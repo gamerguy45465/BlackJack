@@ -3,4 +3,8 @@ project(BlackJack)
 
 set(CMAKE_CXX_STANDARD 26)
 
-add_executable(BlackJack main.cpp)
+add_executable(BlackJack main.cpp
+        Dealer.h
+        Dealer.cpp
+        Player.h
+        Player.cpp)
